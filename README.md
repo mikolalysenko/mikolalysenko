@@ -2,8 +2,6 @@
 
 I lead the Patches team at [Socket](https://socket.dev). I work on what happens between finding a vulnerability and shipping a fix.
 
-In [Socket Patch](https://github.com/SocketDev/socket-patch/pull/2153), I changed a Rust CLI so it can finish even when nobody is there to press a key. [This test](https://github.com/SocketDev/socket-patch/blob/f62d1ca7c5635b3d7409933110950cd50ac30ddf/crates/socket-patch-cli/tests/cli/list_tty.rs#L708-L767) simulates terminals launched by Codex and Claude Code. In [Permission Matrix](https://github.com/mikolalysenko/permission-matrix), I test whether a file policy behaves consistently across tools and distinguish blocked operations from broken tests.
-
 - [Our original GPT-3 scanner](https://socket.dev/blog/using-gpt-at-work) · [Precomputed reachability](https://docs.socket.dev/docs/precomputed-reachability)
 - [How we validate a fix](https://socket.dev/blog/zero) · [VeriPort](https://arxiv.org/abs/2606.22704) · [Instant Software Factories](https://arxiv.org/abs/2610.36254)
 - [Signed Distance Physics](https://github.com/mikolalysenko/sdf-avbd) · [Live demo](https://mikolalysenko.github.io/sdf-avbd/demo/) · [Benchmark results](https://mikolalysenko.github.io/sdf-avbd/results/)
