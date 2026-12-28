@@ -10,8 +10,9 @@ I built [**RatNES**](https://github.com/mikolalysenko/ratnes), an NES emulator i
 
 Our replay uses [HappyLee’s route](https://tasvideos.org/1715M) through the 1-1 bonus room and MrWint’s [smb-opt](https://github.com/MrWint/smb-opt). Thanks to the [TAS researchers and movie authors](https://github.com/mikolalysenko/ratnes/blob/main/runs/README.md#publication-credits), [100thCoin](https://github.com/100thCoin/AccuracyCoin) and the [NES hardware testers](https://github.com/mikolalysenko/ratnes/blob/main/docs/test-roms.md#benchmark-credits) who made this work possible.
 
-### Other recent projects
+### Recent projects
 
+- [**RatNES**](https://github.com/mikolalysenko/ratnes) models the NES one CPU cycle at a time. [Explore replays for Mario, Zelda, Battletoads and Contra](https://github.com/mikolalysenko/ratnes/blob/main/runs/README.md) · [The NES on one sheet (PDF)](https://raw.githubusercontent.com/mikolalysenko/ratnes/main/docs/media/nes-formal-spec.pdf)
 - [**Sentar**](https://github.com/mikolalysenko/ratnes/tree/main/tools/sentar) looks for button presses that could produce a video. In [the LeKukie example](https://github.com/mikolalysenko/ratnes/releases/tag/sentar-examples-2026-12-27), two different input sequences produced identical video and audio.
 - [**Signed Distance Physics**](https://github.com/mikolalysenko/sdf-avbd) simulates contact between shapes defined by functions. [Try the WebGPU demo](https://mikolalysenko.github.io/sdf-avbd/demo/) · [Benchmark results](https://mikolalysenko.github.io/sdf-avbd/results/)
 - [**ratdis**](https://github.com/mikolalysenko/ratdis) is a Redis-compatible cache. [**ratgnix**](https://github.com/mikolalysenko/ratgnix) is an HTTP reverse proxy and load balancer. Both are experiments in Rattle.
