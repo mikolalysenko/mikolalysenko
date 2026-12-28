@@ -6,11 +6,19 @@
 
 I’m a founding engineer at [Socket](https://socket.dev), where I lead the [Patches team](https://github.com/SocketDev/socket-patch). We backport security fixes to the versions of open source packages developers already use. Our patches cover [100% of known, patchable RubyGems CVEs](https://socket.dev/blog/zero) reviewed before December 1, 2026.
 
-I like solving hard problems. Right now I’m interested in using formal methods and artificial intelligence to write and verify software.
+I like solving hard problems. Right now I’m interested in using formal methods and artificial intelligence to write and verify software. I also coach students for [Math Kangaroo](https://mathkangaroo.org/mks/).
 
 - I built Socket’s [LLM-based malware scanner](https://socket.dev/blog/using-gpt-at-work) and co-invented [precomputed reachability](https://docs.socket.dev/docs/precomputed-reachability). I’m a co-inventor on [seven US patents at Socket](https://mikolalysenko.github.io/#patents), [most recently](https://patents.google.com/patent/US12839219B2/en) with Jonah Ghebremichael and Alexandros Kapravelos.
 - As Chief Scientist at Codemao, I led Box3, a multiplayer voxel platform that reached 10,000 daily users, and built its game engine. Before that, I wrote [Plotly’s WebGL backend](https://github.com/gl-vis).
-- ACM ICPC World Finalist with [Michigan Tech in 2008](https://icpc.global/community/history/brochures/world-finals-2008-brochure.pdf#page=19) and [UW–Madison in 2009](https://icpc.global/community/history/brochures/world-finals-2009-brochure.pdf#page=41). [CRA Outstanding Undergraduate Researcher Award, Honorable Mention](https://archive.cra.org/CRN/articles/jan08/awards.html) (2008).
+
+<details>
+<summary>Education and honors</summary>
+
+BS in computer science at Michigan Tech. Doctoral studies in computer science and mechanical engineering at UW–Madison.
+
+ACM ICPC World Finalist with [Michigan Tech in 2008](https://icpc.global/community/history/brochures/world-finals-2008-brochure.pdf#page=19) and [UW–Madison in 2009](https://icpc.global/community/history/brochures/world-finals-2009-brochure.pdf#page=41). [CRA Outstanding Undergraduate Researcher Award, Honorable Mention](https://archive.cra.org/CRN/articles/jan08/awards.html) (2008).
+
+</details>
 
 ### Recent projects
 
