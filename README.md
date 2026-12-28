@@ -37,10 +37,12 @@ Shrek Trigger and Secret of Goku use your own copy of the original SNES game.
 
 ### Background
 
+I’m a co-inventor on [seven US patents at Socket](https://mikolalysenko.github.io/#patents). The [most recent grant](https://patents.google.com/patent/US12839219B2/en), with Jonah Ghebremichael and Alexandros Kapravelos, covers combining patches while minimizing code changes.
+
 I was an ACM ICPC World Finalist with [Michigan Tech in 2008](https://icpc.global/community/history/brochures/world-finals-2008-brochure.pdf#page=19) and [UW–Madison in 2009](https://icpc.global/community/history/brochures/world-finals-2009-brochure.pdf#page=41). In 2008 I received an [Honorable Mention for the CRA Outstanding Undergraduate Researcher Award](https://archive.cra.org/CRN/articles/jan08/awards.html).
 
 ### Research and talks
 
-- [Socket’s malware scanner](https://socket.dev/blog/using-gpt-at-work) · [Precomputed reachability](https://docs.socket.dev/docs/precomputed-reachability) · [How we validate a fix](https://socket.dev/blog/zero)
+- [Socket’s LLM-based malware scanner](https://socket.dev/blog/using-gpt-at-work) · [Precomputed reachability](https://docs.socket.dev/docs/precomputed-reachability) · [How we validate a fix](https://socket.dev/blog/zero)
 - [VeriPort](https://arxiv.org/abs/2606.22704) · [Instant Software Factories](https://arxiv.org/abs/2610.36254) · [ICSE 2025](https://arxiv.org/abs/2403.12196) · [ConfuGuard, ICSE 2026](https://doi.org/10.1145/3744916.3773229) · [MalwareBench, MSR 2024](https://2024.msrconf.org/details/msr-2024-data-and-tool-showcase-track/21/MalwareBench-Malware-samples-are-not-enough)
 - [Delete all CVEs, NodeConf EU 2026](https://www.youtube.com/watch?v=zWTmX6cRRqo) · [AI powered malware hunting at scale, NodeConf EU 2024](https://www.youtube.com/watch?v=cxJPiMwoIyY) · [More talks](https://mikolalysenko.github.io/#talks)
