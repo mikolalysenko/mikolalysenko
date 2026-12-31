@@ -9,7 +9,7 @@ I’m a founding engineer at [Socket](https://socket.dev), where I lead the [Pat
 I like solving hard problems. Right now I’m interested in using formal methods and artificial intelligence to write and verify software. I also coach students for [Math Kangaroo](https://mathkangaroo.org/mks/).
 
 - I built Socket’s [LLM-based malware scanner](https://socket.dev/blog/using-gpt-at-work) and co-invented [precomputed reachability](https://docs.socket.dev/docs/precomputed-reachability). I’m a co-inventor on [seven US patents at Socket](https://mikolalysenko.github.io/#patents), [most recently](https://patents.google.com/patent/US12839219B2/en) with Jonah Ghebremichael and Alexandros Kapravelos. Six more US applications are published.
-- I maintain 611 [npm packages](https://www.npmjs.com/~mikolalysenko) and first published 470 of them. Those 470 were downloaded more than 3.6 billion times in 2026.
+- I maintain [611 npm packages](https://www.npmjs.com/~mikolalysenko), including ndarray, regl and many of the stack.gl and scijs modules. They were downloaded more than 4.3 billion times in 2026. The scijs, stack.gl, gl-vis, glslify and regl organizations hold another 47 published by other contributors.
 - As Chief Scientist at Codemao, I led Box3, a multiplayer voxel platform that reached 10,000 daily users, and built its game engine. Before that, I wrote [Plotly’s WebGL backend](https://github.com/gl-vis).
 
 <details>
